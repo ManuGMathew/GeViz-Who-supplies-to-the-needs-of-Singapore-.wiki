@@ -1,7 +1,4 @@
-<p class=Title1> Click the link below to download the complete report PDF file including installation guide and user guide. <br>
-</p>
-[[File:ISSS608 VA Group17 Paper.pdf|centre|1000px]]
-<br><br>
+
 <div class=WordSection1>
 
 <p class=MsoNormal><b>Abstract</b><span style='color:black'>—</span> <span
@@ -95,7 +92,7 @@ analyse information with the use of visual analytical techniques. [2]</p>
 <span lang=EN-GB>The overview of our approach can be seen in the following
 figure.</span></p>
 
-![G17_Fig01.png](https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/5/5e/G17_Fig01.png)
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/5/5e/G17_Fig01.png|500px]]</span></p>
 
 <p class=BodyNoIndent><span lang=EN-GB>Prior data pre-processing will be
 carried out to add in the ministry that these agencies belong to. In addition,
@@ -112,7 +109,7 @@ information at ease with an interactive interface.</span></p>
 
 <h2>Network Visualization</h2>
 
-![G17_Fig02.png](https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/a/a6/G17_Fig02.png)
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/a/a6/G17_Fig02.png/750px-G17_Fig02.png|500px]]</span></p>
 
 <p class=MsoNormal><b><i>visNetwork</i></b> was chosen as our preferred library
 to visualize network relations as it fosters interactivity which a user will be
@@ -139,7 +136,7 @@ we can easily perform dataframe manipulation.</p>
 two tibble object where we can use a combination of <i>activate</i> and <i>as_tibble</i>
 functions to help extract the node and edge table.</p>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig03.png|400px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/e/e8/G17_Fig03.png/600px-G17_Fig03.png|400px]]</span></p>
 
 <p class=MsoNormal>Once we have the relevant information, we can create a
 “Group” column and visNetwork will be able to display these groups as distinct
@@ -150,7 +147,7 @@ are involved between 2 nodes.</p>
 
 <h2>Treemap</h2>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig04.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/0/0a/G17_Fig04.png/750px-G17_Fig04.png|500px]]</span></p>
 
 <p class=BodyNoIndent><span lang=EN-GB>Treemap is a powerful way to visualize
 hierarchical data using nested rectangles. The advantage is that all data can
@@ -170,7 +167,7 @@ agencies and the top N suppliers within each individual agency.</span></p>
 
 <h2>Sankey Diagram</h2>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig05.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/6/69/G17_Fig05.png/750px-G17_Fig05.png|500px]]</span></p>
 
 <p class=BodyNoIndent><span lang=EN-GB>Sankey Diagram is another effective way
 to visualize a network graph as flow. The advantage of Sankey Diagram over Sunburst
@@ -197,7 +194,7 @@ component axes by LDAvis library in R.  (https://nlp.stanford.edu/events/illvi2
 </p>
 <br>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig06.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/b/b1/G17_Fig06.png/750px-G17_Fig06.png|500px]]</span></p>
 
 <p class=MsoNormal>LDA by setting the number of topics to 5 extracted 3 distinct
 topics (Topic 2, 3, and 5) on the plane of principal components as shown in the
@@ -224,7 +221,7 @@ boards, state, departments, organs)</p>
 <h2>Time Series </h2>
 '''1. Calendar Plot'''
 <br>
-[[Image:G17_Fig07.png|500px]]
+[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/7/71/G17_Fig07.png/750px-G17_Fig07.png|500px]]
 <br>
 
 <p class=BodyNoIndent><span lang=EN-GB>The essence to plot a calendar chart
@@ -242,7 +239,7 @@ help prepare for these peak bidding cycles. </span></p>
 
 '''2. Stacked Line Chart'''
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig08.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/b/b7/G17_Fig08.png/750px-G17_Fig08.png|500px]]</span></p>
 
 <br clear=ALL>
 The stacked plot was created using the <b><i>dygraph </i></b>library which is a
@@ -264,7 +261,7 @@ entitles in this section.</span></p>
 
 <h2> Network Overview</h2>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig09.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/8/82/G17_Fig09.png/750px-G17_Fig09.png|500px]]</span></p>
 <br>
 
 <p class=Body><span lang=EN-GB>Using Ministry of Finance (MOF) as an example,
@@ -279,7 +276,7 @@ contracts.</span></p>
 <p class=BodyNoIndent><span lang=EN-GB>Here, MOF – Vital have sent out the
 greatest number of tenders amongst other agencies from MOF.</span></p>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig10.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/3/39/G17_Fig10.png/750px-G17_Fig10.png|500px]]</span></p>
 <br>
 
 <p class=Body><span lang=EN-GB>If we are interested to know the details of the
@@ -287,7 +284,7 @@ tenders MOF – Vital have made, we can filter based on Agency and view the
 details in an interactive data table below. Sorting by awarded date, we will be
 able to find out the most recent contracts. </span></p>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig11.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/4/49/G17_Fig11.png/750px-G17_Fig11.png|500px]]</span></p>
 <br>
 
 <p class=Body><span lang=EN-GB>The inclusion of the search function also allows
@@ -297,7 +294,7 @@ purchases across the entire public sector to determine quotation prices. This
 will not be made possible without the use of LDA where it has helped us
 generate a series of procurement types which a tender could belong to. </span></p>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig12.png|300px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/0/01/G17_Fig12.png/450px-G17_Fig12.png|300px]]</span></p>
 <br>
 
 <p class=Body><span lang=EN-GB>This is an additional feature which have been
@@ -307,7 +304,7 @@ across topics for 1 observation. This means that a procurement contract could
 be multi-labelled instead. Now, we can suggest possible suppliers to invite
 during the tender notification process.</span></p>
 
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig13.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/e/e1/G17_Fig13.png/750px-G17_Fig13.png|500px]]</span></p>
 <br>
 
 <p class=Body><span lang=EN-GB>With the introduction of the betweenness
@@ -319,7 +316,7 @@ security personnel across government agencies. </span></p>
 <br>
 
 <h2>Supplier Analysis</h2>
-<p class=Body><span lang=EN-GB>[[Image:G17_Fig14.png|500px]]</span></p>
+<p class=Body><span lang=EN-GB>[[https://wiki.smu.edu.sg/1718t3isss608/img_auth.php/thumb/f/fc/G17_Fig14.png/750px-G17_Fig14.png|500px]]</span></p>
 
 <p class=Body><span lang=EN-GB>If we are interested to find out the Agencies
 that a particular supplier has previously dealt with, we will also be able to
